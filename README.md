@@ -30,7 +30,7 @@ separate submissions; the policy URL does not fill them out automatically.
 
 ## Maintain the policy
 
-- Developer/controller: **Theodor Hartleitner, publishing as FindusLab**, Austria.
+- Developer/controller: **Theodor Hartleitner (FindusLab)**, a project alias, not a company, Austria.
 - Public support/privacy email: **findus.lab@gmail.com**.
 - Intended audience: general audience, not specifically directed at children.
 - Policy text: `docs/privacy/index.html`; update the date when changing it.
